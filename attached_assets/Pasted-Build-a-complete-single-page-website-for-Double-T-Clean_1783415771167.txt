@@ -1,0 +1,17 @@
+Build a complete, single-page website for "Double T Cleaning Service", a professional cleaning company in Bole Brass, Addis Ababa, Ethiopia, serving homes, offices, and businesses, available 24/7. Output a single self-contained index.html file with all CSS and JS inline. No frameworks, no build step.
+
+SECTIONS (in order):
+1. Sticky header: "DOUBLE T" wordmark with a small sparkle/shine SVG icon + nav (Services, Why Us, How It Works, Reviews, Get a Quote) + prominent "Free Quote" button
+2. Hero: headline like "A Spotless Space, Every Time", subline about professional home & office cleaning in Addis Ababa available 24/7, two CTAs: "Call +251 98 646 0769" (tel: link) and "Get a Free Quote" (scrolls to quote form). Add a small trust badge row under the CTAs: "5.0★ Rated · 24/7 Available · Trained Team"
+3. Services grid (6 cards with inline SVG icons): Home Deep Cleaning, Office & Commercial Cleaning, Sofa & Carpet Cleaning, Post-Construction Cleaning, Move-In/Move-Out Cleaning, Regular Scheduled Cleaning
+4. "How It Works" strip: 3 steps — Request a free quote → We arrive with our own equipment → Enjoy your spotless space
+5. "Why Double T" section (4 points): trained & trustworthy staff, we bring all equipment and supplies, flexible scheduling including nights & weekends, satisfaction guaranteed
+6. Reviews: 3 short natural-sounding testimonials about thorough professional cleaning and trustworthy staff (write original ones)
+7. Quote request form: name, phone, service type (dropdown of the 6 services), property size (small/medium/large), preferred date — no backend needed, on submit show "Thank you! We'll call you back within the hour." Also show the phone number large next to the form with "Prefer to talk? Call us directly."
+8. Footer: name, phone, WhatsApp link (wa.me with same number), service area "All of Addis Ababa", "Website by [my name]"
+
+DETAILS:
+- Fully mobile-responsive; floating call button fixed bottom-right on mobile
+- Smooth scroll, subtle fade-in animations
+- Amharic subtitles under the main headline (ሙያዊ የጽዳት አገልግሎት — 24/7) and on CTA buttons (ይደውሉ / ነጻ ዋጋ ይጠይቁ)
+- Clean, well-commented code
